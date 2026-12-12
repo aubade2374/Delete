@@ -36,7 +36,9 @@ export default function LandingPage() {
         <div className="flex items-center gap-6">
           <nav>
             <Link href="/" className="text-gray-600 hover:text-blue-600 mr-4">Home</Link>
-            <Link href="/about-us" className="text-gray-600 hover:text-blue-600">About Us</Link>
+            <Link href="/cart" className="text-gray-600 hover:text-blue-600 mr-4">Cart</Link>
+            <Link href="/about-us" className="text-gray-600 hover:text-blue-600 mr-4">About Us</Link>
+            <Link href="/contact" className="text-gray-600 hover:text-blue-600">Contact</Link>
           </nav>
           {status === "loading" ? (
             <span className="text-gray-400 text-sm">Loading...</span>

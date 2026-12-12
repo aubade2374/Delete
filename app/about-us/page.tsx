@@ -14,6 +14,7 @@ const AboutUsPage = () => {
         <nav className="flex items-center gap-4">
           <Link href="/" className="text-gray-600 hover:text-blue-600">Home</Link>
           <Link href="/about-us" className="text-gray-800 font-medium">About Us</Link>
+          <Link href="/contact" className="text-gray-600 hover:text-blue-600">Contact</Link>
         </nav>
       </header>
 
